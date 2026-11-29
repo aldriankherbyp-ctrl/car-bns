@@ -1,0 +1,25 @@
+{
+  "name": "car-bns",
+  "version": "1.0.0",
+  "description": "- Name: Perez, Aldrian Kherby G. | GitHub: aldriankherbyp-ctrl | Role: Product Owner (does not code)\r - Name: Desiderio, Arian James | GitHub: arianjamesdesiderio | Role: QA / Scrum Master\r - Name: Gumatay, Jhared | GitHub: BaiPiEn | Role: QA / Scrum Master\r - Name: Mangandi, Charles Christian | GitHub: printfherecodes | Role: Frontend Developer\r - Name: Valderama, Justin Raine | GitHub: justinrainevalderama | Role: Backend Developer",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node index.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/aldriankherbyp-ctrl/car-bns.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/aldriankherbyp-ctrl/car-bns/issues"
+  },
+  "homepage": "https://github.com/aldriankherbyp-ctrl/car-bns#readme",
+  "dependencies": {
+    "express": "^5.3.0"
+  }
+}
